@@ -1,0 +1,22 @@
+# Java
+target/
+*.class
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Node
+frontend/node_modules/
+
+# React build
+frontend/build/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
